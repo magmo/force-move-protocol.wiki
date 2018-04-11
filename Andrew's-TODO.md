@@ -1,4 +1,4 @@
-* [ ] Best practices and why of solidity development doc
+* [ ] [Best Practices](https://github.com/magmo/forced_move_games/wiki/Solidity-Best-Practices) and why of solidity development doc
 * [ ] Successfully deploy a smart contract to the test net
 * [ ] Buy some ether
 * [ ] Download cipher browser and transfer your ether there
