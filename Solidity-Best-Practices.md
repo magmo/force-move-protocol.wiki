@@ -32,4 +32,7 @@ See [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#rational-and-in
 >Each account has a persistent memory area which is called storage. Storage is a key-value store that maps 256-bit words to 256-bit words.
 
 
+### Right-bit-shifts
+From [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#integers):
+>The results produced by shift right of negative values of signed integer types is different from those produced by other programming languages. In Solidity, shift right maps to division so the shifted negative values are going to be rounded towards zero (truncated). In other programming languages the shift right of negative values works like division with rounding down (towards negative infinity).
 
