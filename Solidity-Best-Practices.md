@@ -36,3 +36,6 @@ See [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#rational-and-in
 From [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#integers):
 >The results produced by shift right of negative values of signed integer types is different from those produced by other programming languages. In Solidity, shift right maps to division so the shifted negative values are going to be rounded towards zero (truncated). In other programming languages the shift right of negative values works like division with rounding down (towards negative infinity).
 
+### Data location
+Whether or not a copy of data is made or a reference is created depends on the context. See [the docs](https://solidity.readthedocs.io/en/v0.4.21/types.html#data-location)
+
