@@ -39,3 +39,6 @@ From [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#integers):
 ### Data location
 Whether or not a copy of data is made or a reference is created depends on the context. See [the docs](https://solidity.readthedocs.io/en/v0.4.21/types.html#data-location)
 
+### Multi-dimensional arrays
+[link](https://solidity.readthedocs.io/en/v0.4.21/types.html#arrays)
+>As an example, an array of 5 dynamic arrays of uint is uint[][5] (note that the notation is reversed when compared to some other languages).
