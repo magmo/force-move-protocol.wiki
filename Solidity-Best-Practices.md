@@ -12,3 +12,8 @@ Protect against integer overflows by always using SafeMath, and avoiding type in
 
 See also:
 [Overflows & Underflows](https://medium.com/loom-network/how-to-secure-your-smart-contracts-6-solidity-vulnerabilities-and-how-to-avoid-them-part-1-c33048d4d17d) and [SafeMath to protect from overflows](https://ethereumdev.io/safemath-protect-overflows/)
+
+## Gotchas
+### All storage is 256-bits wide.
+[TODO: What are the implications of this?] From [the docs](https://solidity.readthedocs.io/en/v0.4.21/introduction-to-smart-contracts.html#storage-memory-and-the-stack):
+>Each account has a persistent memory area which is called storage. Storage is a key-value store that maps 256-bit words to 256-bit words.
