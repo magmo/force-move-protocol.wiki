@@ -20,7 +20,16 @@ TODO: Understand what's meant by this:
 
 See: [simple open auction](https://solidity.readthedocs.io/en/v0.4.21/solidity-by-example.html#simple-open-auction)
 
+## Integer division
+TODO: Verify that this is true! (It's not in any recent release notes.)
+>Division on integer literals used to truncate in earlier versions, but it will now convert into a rational number, i.e. 5 / 2 is not equal to 2, but to 2.5.
+
+See [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#rational-and-integer-literals).
+
 ## Gotchas
 ### All storage is 256-bits wide.
 [TODO: What are the implications of this?] From [the docs](https://solidity.readthedocs.io/en/v0.4.21/introduction-to-smart-contracts.html#storage-memory-and-the-stack):
 >Each account has a persistent memory area which is called storage. Storage is a key-value store that maps 256-bit words to 256-bit words.
+
+
+
