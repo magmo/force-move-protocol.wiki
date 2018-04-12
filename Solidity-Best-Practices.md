@@ -13,6 +13,13 @@ Protect against integer overflows by always using SafeMath, and avoiding type in
 See also:
 [Overflows & Underflows](https://medium.com/loom-network/how-to-secure-your-smart-contracts-6-solidity-vulnerabilities-and-how-to-avoid-them-part-1-c33048d4d17d) and [SafeMath to protect from overflows](https://ethereumdev.io/safemath-protect-overflows/)
 
+## External function calls
+Special care must always be taken when calling functions external to a contract.
+TODO: Understand what's meant by this:
+> the recipient can call this function again as part of the receiving call before `send` returns
+
+See: [simple open auction](https://solidity.readthedocs.io/en/v0.4.21/solidity-by-example.html#simple-open-auction)
+
 ## Gotchas
 ### All storage is 256-bits wide.
 [TODO: What are the implications of this?] From [the docs](https://solidity.readthedocs.io/en/v0.4.21/introduction-to-smart-contracts.html#storage-memory-and-the-stack):
