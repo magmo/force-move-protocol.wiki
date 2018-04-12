@@ -1,1 +1,14 @@
 # Solidity Best Practices
+
+>There's an underhanded solidity coding contest running 24/7, it's called 'Ethereum'
+
+## Overflows/Underflows
+You should have come across the SafeMath library in the Cryptozombies course (Lesson 5, Chapter 9). Integer overflows [are real](https://solidity.readthedocs.io/en/v0.4.21/frequently-asked-questions.html#how-do-for-loops-work)! See:
+>If you use for (var i = 0; i < a.length; i ++) { a[i] = i; }, then the type of i will be inferred only from 0, whose type is uint8. This means that if a has more than 255 elements, your loop will not terminate because i can only hold values up to 255.
+>
+> Better use for (uint i = 0; i < a.length...
+
+Protect against integer overflows by always using SafeMath, and avoiding type inference with the `var` keyword.
+
+See also:
+[Overflows & Underflows](https://medium.com/loom-network/how-to-secure-your-smart-contracts-6-solidity-vulnerabilities-and-how-to-avoid-them-part-1-c33048d4d17d) and [SafeMath to protect from overflows](https://ethereumdev.io/safemath-protect-overflows/)
