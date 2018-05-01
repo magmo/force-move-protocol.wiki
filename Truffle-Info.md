@@ -16,6 +16,10 @@ The available commands are defined [here](https://github.com/trufflesuite/truffl
 
 QUESTION: I want to explore a test case. Can I include a debugger in the testing framework so that the `debugger;` keyword will take effect?
 
+
+### Dynamically created contracts
+Truffle dynamically creates some contracts at test time based on your local environment. For instance, the `DeployedAddresses` contract, found in the meta-file `truffle/DeployedAddresses.sol`, gives you access to the address of contracts deployed locally via `truffle migrate`.
+
 ## The test network
 
 The test network connected to both `truffle test` and `truffle develop` comes with [10 (hard-coded) accounts](https://github.com/trufflesuite/truffle-core/blob/d99ebcbb869de9326076183bfa90ee9f460fa89c/lib/commands/develop.js#L58-L67)
