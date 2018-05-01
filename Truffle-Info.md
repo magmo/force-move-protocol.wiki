@@ -12,10 +12,10 @@ The available commands are defined [here](https://github.com/trufflesuite/truffl
 
 ## Testing
 
-`truffle test` runs test files in the `./tests` directory. You test cases are automatically attached to a testRPC network.
+`truffle test` runs test files in the `./tests` directory. You test cases are automatically attached to a testRPC (ganache?) network created specifically* for the test run.
+* needs confirming? What if I've specified a network in `truffle.js`?
 
 QUESTION: I want to explore a test case. Can I include a debugger in the testing framework so that the `debugger;` keyword will take effect?
-
 
 ### Dynamically created contracts
 Truffle dynamically creates some contracts at test time based on your local environment. For instance, the `DeployedAddresses` contract, found in the meta-file `truffle/DeployedAddresses.sol`, gives you access to the address of contracts deployed locally via `truffle migrate`.
