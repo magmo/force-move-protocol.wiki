@@ -20,7 +20,7 @@ If you specify a network in `truffle.js`, your tests will run using that network
 
 If you do not specify a network in `truffle.js`, your tests will run on a freshly created ganache (testRPC?) network.
 
-By default, transactions are sent to the network from the address found at `accounts[0]`. You can specify the sender with `web3.eth.sendTransaction({from: <sender address>, to: <receiver address>, value: <number of wei>})`.
+By default, transactions are sent to the network from the address found at `accounts[0]`. In a test file, you can specify the sender with `web3.eth.sendTransaction({from: <sender address>, to: <receiver address>, value: <number of wei>})`.
 
 ### Questions
 1. I want to explore a test case. Can I include a debugger in the testing framework so that the `debugger;` keyword will take effect?
@@ -34,4 +34,4 @@ Truffle dynamically creates some contracts at test time based on your local envi
 
 The test network connected to both `truffle test` and `truffle develop` comes with [10 (hard-coded) accounts](https://github.com/trufflesuite/truffle-core/blob/d99ebcbb869de9326076183bfa90ee9f460fa89c/lib/commands/develop.js#L58-L67)
 
-QUESTION: who pays the gas fees in a transaction? It seems like it's the first address in the (hard-coded) `accounts` list.
+Note that `truffle migrate` charges the gas fee to the first such account in order to deploy contracts. This results in unpredictable test behaviour if using `accounts[0]` in a test case.
