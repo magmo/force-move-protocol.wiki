@@ -6,7 +6,11 @@ A place to jot notes about truffle, and fill in gaps in the truffle documentatio
 
 The network used when running a truffle command depends on the context:
 
-If you specify a network in `truffle.js`, truffle will run using that network by default. This is useful in case you'd like to run `truffle debug` on a particular transaction. (Note that `truffle debug` is broken as of version v4.1.7. Also, you can't debug transactions sent during test runs, since they get rolled back.)
+If you specify a network in `truffle.js`, truffle will run using that network by default. This is useful in case you'd like to run `truffle debug` on a particular transaction.
+
+Note that `truffle debug` is broken as of version v4.1.7. Also, you can't debug transactions sent during test runs, since they get rolled back*.
+
+*Empirically, they don't seem to get rolled back. This means tests are not only non-deterministic, but they are also non-idempotent.
 
 Some notes:
 * this network must be running -- if it's a local network, you'll need to start a test network using ganache or ganache-cli
