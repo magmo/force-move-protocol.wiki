@@ -12,10 +12,20 @@ The available commands are defined [here](https://github.com/trufflesuite/truffl
 
 ## Testing
 
-`truffle test` runs test files in the `./tests` directory. You test cases are automatically attached to a testRPC (ganache?) network created specifically* for the test run.
-* needs confirming? What if I've specified a network in `truffle.js`?
+`truffle test` runs test files in the `./tests` directory.
 
-QUESTION: I want to explore a test case. Can I include a debugger in the testing framework so that the `debugger;` keyword will take effect?
+If you specify a network in `truffle.js`, your tests will run using that network. Some notes:
+* this network must be running -- if it's a local network, you'll need to start a test network using ganache or ganache-cli
+* truffle will not alter the network's state prior to running the network's state. This results in non-deterministic tests.
+
+If you do not specify a network in `truffle.js`, your tests will run on a freshly created ganache (testRPC?) network.
+
+By default, transactions are sent to the network from the address found at `accounts[0]`. You can specify the sender with `web3.eth.sendTransaction({from: <sender address>, to: <receiver address>, value: <number of wei>})`.
+
+### Questions
+1. I want to explore a test case. Can I include a debugger in the testing framework so that the `debugger;` keyword will take effect?
+2. If I specify a network in `truffle.js`, are the changes made during test cases reverted? What happens if another application is concurrently using this network?
+3. If I want to send a truffle `Contract` instance some ether, how can I specify the sender? This doesn't seem to work: `contractInstance.send({from: <some address>, value: <some wei>})`
 
 ### Dynamically created contracts
 Truffle dynamically creates some contracts at test time based on your local environment. For instance, the `DeployedAddresses` contract, found in the meta-file `truffle/DeployedAddresses.sol`, gives you access to the address of contracts deployed locally via `truffle migrate`.
