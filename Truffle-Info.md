@@ -14,7 +14,7 @@ The available commands are defined [here](https://github.com/trufflesuite/truffl
 
 `truffle test` runs test files in the `./tests` directory.
 
-If you specify a network in `truffle.js`, your tests will run using that network. This is useful in case you'd like to run `truffle debug` on a particular transaction. (Note that `truffle debug` is broken as of version v4.1.7.)
+If you specify a network in `truffle.js`, your tests will run using that network. This is useful in case you'd like to run `truffle debug` on a particular transaction. (Note that `truffle debug` is broken as of version v4.1.7. Also, you can't debug transactions sent during test runs, since they get rolled back.)
 
 Some notes:
 * this network must be running -- if it's a local network, you'll need to start a test network using ganache or ganache-cli
