@@ -50,3 +50,17 @@ While testing the behaviour of functions that send ether between accounts, one n
 2. designate `accounts[0]` to pay transaction fees, and use other accounts to test behaviour
 
 (2) is limiting, since sometimes a function must be called by a particular user.
+
+### The Fallback function
+The fallback function of a contract, which is an unnamed function, is called in two cases:
+1. when a function is called on a contract that has no function defined with the given signature
+2. when the contract receives ether, unless it's as a recipient of a coinbase transaction (aka miner block reward) or as a destination of a selfdestruct.
+
+The function can't be overloaded. Hence, it does not exist by default, and so at a minimum, the following is required to receive ether through transfers.
+```
+  function () public payable {}
+```
+
+Read [the docs](http://solidity.readthedocs.io/en/v0.4.23/contracts.html#fallback-function) for more details.
+
+QUESTION: What behaviour would I want to be performed in both scenario 1 and 2?
