@@ -42,3 +42,11 @@ Whether or not a copy of data is made or a reference is created depends on the c
 ### Multi-dimensional arrays
 [link](https://solidity.readthedocs.io/en/v0.4.21/types.html#arrays)
 >As an example, an array of 5 dynamic arrays of uint is uint[][5] (note that the notation is reversed when compared to some other languages).
+
+### Transaction costs and testing
+
+While testing the behaviour of functions that send ether between accounts, one needs to consider transaction costs. There are a couple of work-arounds for this:
+1. use `web3.eth.sendTransaction({other_params, gasPrice: 0})`
+2. designate `accounts[0]` to pay transaction fees, and use other accounts to test behaviour
+
+(2) is limiting, since sometimes a function must be called by a particular user.
