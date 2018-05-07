@@ -27,4 +27,4 @@ TODO: Verify that this is true! (It's not in any recent release notes.)
 See [here](https://solidity.readthedocs.io/en/v0.4.21/types.html#rational-and-integer-literals).
 
 ## Gotchas
-[Moves](https://github.com/magmo/minimal-viable-force-move-games/wiki/Solidity-Gotchas)
+[Moved](https://github.com/magmo/minimal-viable-force-move-games/wiki/Solidity-Gotchas)
