@@ -43,7 +43,7 @@ Starting in version 1.0, web3.utils includes `soliditySha3` which provides an im
 
 Question: How can I compare ethereum `keccak256` hashes and <insert context> SHA3 hashes?
 
-## Libraries should only contain pure or view functions.
+## Library functions cannot be called with `CALL`
 
 See [the docs](http://solidity.readthedocs.io/en/v0.4.24/contracts.html#call-protection-for-libraries).
 
