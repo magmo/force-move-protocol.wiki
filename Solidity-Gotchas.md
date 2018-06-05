@@ -42,3 +42,7 @@ Ethereum includes the keccak function for computing hashes, but uses different p
 Starting in version 1.0, web3.utils includes `soliditySha3` which provides an implementation of ethereum's `keccak256` function. However, note that (at the time of this comment) truffle uses version 0.20.x, which doesn't yet include `soliditySha3`.
 
 Question: How can I compare ethereum `keccak256` hashes and <insert context> SHA3 hashes?
+
+## Libraries should only contain pure or view functions.
+
+See [the docs](http://solidity.readthedocs.io/en/v0.4.24/contracts.html#call-protection-for-libraries).
