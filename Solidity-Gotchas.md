@@ -46,3 +46,5 @@ Question: How can I compare ethereum `keccak256` hashes and <insert context> SHA
 ## Libraries should only contain pure or view functions.
 
 See [the docs](http://solidity.readthedocs.io/en/v0.4.24/contracts.html#call-protection-for-libraries).
+
+>Tom: if you have a non-pure/view function in a library, calling it will cause a `revert` with no further explanation
