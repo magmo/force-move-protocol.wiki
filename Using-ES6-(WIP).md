@@ -34,6 +34,8 @@ When we run `lerna bootstrap`, it will then transpile our `src` code into the `l
 ESM provides an easier, fewer-moving-parts solution, with less backwards-compatible support and a small performance hit.
 
 [Getting it started](https://github.com/standard-things/esm#getting-started) is [easy](https://github.com/magmo/force-move-games/pull/16/commits/93c372e93aa6ead8577a72d1842fab554f79d1fa).
+Only fmg-core is intended to be consumed.
+If we wish to add CJS support to `fmg-payments`, we would have to add the boilerplate to `fmg-payments/index.js` as well as update `fmg-payments/package.json` accordingly.
 
 There are no dependencies required by the consumer of the module -- the ES6 code is transpiled to CJS code on-the-fly inside the module itself.
 
