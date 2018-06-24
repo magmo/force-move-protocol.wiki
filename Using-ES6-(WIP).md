@@ -2,7 +2,7 @@ We want to use ECMAScript in our packages.
 In order for this to be ok as a node module, the code needs to be transpiled to CommonJS.
 There are two options:
 1. We transpile it prior to publishing with [babel](https://babeljs.io/).
-2. We use ESM, which transpiles on-the-fly, with a minimal performance hit (according to Martin).
+2. We use [ESM](https://github.com/standard-things/esm), which transpiles on-the-fly, with a [minimal performance hit](https://github.com/standard-things/esm/issues/2).
 
 # [Babel is a JavaScript compiler](https://babeljs.io/docs/en#babel-is-a-javascript-compiler)
 >Babel is a toolchain that is mainly used to convert ECMAScript 2015+ code into a backwards compatible version of JavaScript in old browsers or environments.
